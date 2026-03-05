@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-worldview-bg: #050510;
+  --color-worldview-panel: rgba(10, 10, 25, 0.6);
+  --color-worldview-border: rgba(50, 50, 100, 0.4);
+  --color-worldview-accent: #00ffcc;
+  --color-worldview-alert: #ff4444;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-worldview-bg);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+}
+
+.glass-panel {
+  background: var(--color-worldview-panel);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--color-worldview-border);
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
